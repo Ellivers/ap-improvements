@@ -1,4 +1,4 @@
-### 4.13.3 (in development)
+### 4.13.3 (2026-12-07)
 - Fixed the episode feed incorrectly asking to remove anime when opening the menu
 - Fixed the "View full poster" link not showing the highest resolution poster
 
